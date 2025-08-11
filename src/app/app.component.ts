@@ -6,7 +6,19 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-  buttonClicked() {
-    console.log('Button Clicked!')
+  orangeCardObj = {
+    planType: 'Simples',
+    planPrice: 100,
+    cardStyle: 'orange' as const
+  }
+
+  purpleCardObj = {
+    planType: 'Completo',
+    planPrice: 200,
+    cardStyle: 'purple' as const
+  }
+
+  onCardButtonClicked() {
+    console.log("onCardButtonClicked")
   }
 }
